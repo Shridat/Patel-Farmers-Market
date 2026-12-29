@@ -1,4 +1,5 @@
 import { MapPin, Phone, Clock } from "lucide-react";
+import { FaInstagram } from "react-icons/fa";
 import Logo from "./Logo";
 
 const quickLinks = [
@@ -25,6 +26,19 @@ const Footer = () => {
               fruits, vegetables, spices and everyday
               grocery essentials in Ontario, California.
             </p>
+            <h3 className="mb-3 font-semibold text-white">
+              Follow Us
+            </h3>
+
+            <a
+              href="https://www.instagram.com/patelfarmersmarket/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow us on Instagram"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white transition-all duration-300 hover:scale-110 hover:bg-harvest hover:text-forest"
+            >
+            <FaInstagram size={24} className="flex h-11 w-11 items-center justify-center rounded-full bg-linear-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white transition-transform hover:scale-110"/>
+            </a>
           </div>
 
           {/* Quick links */}
